@@ -1,0 +1,62 @@
+/* 花玄庵 KAGEN-AN about
+   style.css（共通）のあとに読み込む、はじめにページ専用の差分だけ
+   ※ページヒーローとフェードインは style.css に共通化済み */
+
+/* ---------- リード ---------- */
+.about-lead {
+    padding-top: 88px;
+    padding-bottom: 24px;
+  }
+  
+  /* ---------- 本文ブロック ---------- */
+  .about-block {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  
+  /* 写真は3:2で高さを抑える（文字と写真が1画面におさまる） */
+  .about-photo {
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+  }
+  
+  .about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .about-block .lead {
+    font-size: 14.5px;
+    text-align: justify;
+  }
+  
+  /* ---------- アクセス概要 ---------- */
+  .about-access {
+    padding-top: 64px;
+  }
+  
+  .about-access .access-map img {
+    width: 100%;
+  }
+  /* ---------- スマホ ---------- */
+@media (max-width: 768px) {
+  .about-lead {
+    padding-top: 44px;
+    padding-bottom: 16px;
+  }
+
+  .about-block {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+
+  .about-block .lead {
+    font-size: 13.5px;
+    line-height: 2.1;
+  }
+
+  .about-access {
+    padding-top: 40px;
+  }
+}

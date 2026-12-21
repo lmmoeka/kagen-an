@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お部屋 ROOM｜花玄庵 KAGEN-AN｜黒川温泉</title>
+  <meta name="description" content="花玄庵の七つの客室。植物の名を持つ部屋で、日常を忘れる特別な時間を。離れの特別室から本館の和室まで。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Shippori+Mincho:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="room.css">
+  <script src="common.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 固定：右端の予約ボタン（スマホでは下部バー） -->
+  <a class="reserve" href="reserve.html">ご予約</a>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="header-logo">
+      <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+        <img src="img/logo/Kagenan-wh.png" alt="花玄庵 家紋"></a>
+      <p class="logo-en">KAGEN-AN</p>
+      <p class="logo-sub">KUROKAWA ONSEN</p>
+    </div>
+    <button class="menu-btn" type="button" aria-label="メニュー">
+      <span class="menu-label">MENU</span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+  </header>
+
+  <!-- ページヒーロー -->
+  <section class="page-hero">
+    <img class="page-hero-img" src="img/room/room-rindou.jpg" alt="特別室・竜胆">
+    <div class="page-hero-title">
+      <p class="en-title">ROOM</p>
+      <h1 class="ja-title">お部屋</h1>
+    </div>
+  </section>
+
+  <!-- リード -->
+  <section class="section room-lead fade-in">
+    <img class="section-kamon" src="img/logo/Kagenan-wh.png" alt="">
+    <p class="lead">
+      七つの部屋は、すべて植物の名を持ちます。<br>
+      部屋の広さは植物の大きさに寄せて。<br>
+      離れの特別室から本館の和室まで、過ごし方に合わせてお選びいただけます。
+    </p>
+  </section>
+
+  <!-- 竜胆 -->
+  <section class="section feature room-block fade-in">
+    <div class="feature-photo room-photo">
+      <img src="img/room/room-rindou.jpg" alt="特別室・竜胆">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">RINDOU</p>
+      <h2 class="ja-title">竜胆<span class="reading">りんどう ― 特別室</span></h2>
+      <p class="room-spec">離れ／2名／48㎡／専用露天風呂・庭付き</p>
+      <p class="room-price">¥55,000〜¥60,000</p>
+      <p class="lead">家紋の花の名を持つ、宿でいちばん格のある部屋。専用の露天風呂と庭を備えた離れで、誰にも気兼ねなく、静かな時間をお過ごしいただけます。</p>
+    </div>
+  </section>
+
+  <!-- 銀杏（写真2枚スライド） -->
+  <section class="section feature reverse room-block fade-in">
+    <div class="feature-photo room-photo slideshow">
+      <img src="img/room/room-icho.jpg" alt="新客室・銀杏" class="active">
+      <img src="img/room/room-icho-2.jpg" alt="新客室・銀杏 小上がり">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">ICHO</p>
+      <h2 class="ja-title">銀杏<span class="reading">いちょう ― 新客室</span></h2>
+      <p class="room-spec">新客室／4〜8名／88㎡</p>
+      <p class="room-price">¥25,000〜¥32,000</p>
+      <p class="lead">リニューアルで生まれた大部屋。三世代のご家族やグループで、ひとつの部屋を囲む休日に。畳の広間とベッドを備え、人数に合わせて布団をご用意します。</p>
+    </div>
+  </section>
+
+  <!-- 楓 -->
+  <section class="section feature room-block fade-in">
+    <div class="feature-photo room-photo">
+      <img src="img/room/room-kaede.jpg" alt="離れ・楓">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">KAEDE</p>
+      <h2 class="ja-title">楓<span class="reading">かえで ― 離れ</span></h2>
+      <p class="room-spec">離れ／2〜5名／68㎡／半露天風呂付き</p>
+      <p class="room-price">¥38,000〜¥45,000</p>
+      <p class="lead">紅葉の庭に面した離れ。半露天風呂から四季の移ろいを眺める、静かな滞在を。</p>
+    </div>
+  </section>
+
+  <!-- 桜 -->
+  <section class="section feature reverse room-block fade-in">
+    <div class="feature-photo room-photo">
+      <img src="img/room/room-sakura.jpg" alt="本館・桜">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">SAKURA</p>
+      <h2 class="ja-title">桜<span class="reading">さくら ― 本館</span></h2>
+      <p class="room-spec">本館／3〜5名／55㎡</p>
+      <p class="room-price">¥26,000〜¥32,000</p>
+      <p class="lead">本館の明るい和室。ベッドと畳のスペースを備え、ご家族でもゆったりと。</p>
+    </div>
+  </section>
+
+  <!-- 藤 -->
+  <section class="section feature room-block fade-in">
+    <div class="feature-photo room-photo">
+      <img src="img/room/room-fuji.jpg" alt="本館・藤">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">FUJI</p>
+      <h2 class="ja-title">藤<span class="reading">ふじ ― 本館</span></h2>
+      <p class="room-spec">本館／3〜4名／46㎡</p>
+      <p class="room-price">¥24,000〜¥30,000</p>
+      <p class="lead">本館のツインルーム。窓の外の緑を眺めながら、穏やかな時間を。</p>
+    </div>
+  </section>
+
+  <!-- 桔梗 -->
+  <section class="section feature reverse room-block fade-in">
+    <div class="feature-photo room-photo">
+      <img src="img/room/room-kikyo.jpg" alt="本館・桔梗">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">KIKYO</p>
+      <h2 class="ja-title">桔梗<span class="reading">ききょう ― 本館</span></h2>
+      <p class="room-spec">本館／2〜3名／36㎡／床の間</p>
+      <p class="room-price">¥22,000〜¥28,000</p>
+      <p class="lead">床の間のある、落ち着いた佇まいの部屋。畳に布団を敷く、昔ながらの旅館の過ごし方を。</p>
+    </div>
+  </section>
+
+  <!-- 菫 -->
+  <section class="section feature room-block fade-in">
+    <div class="feature-photo room-photo">
+      <img src="img/room/room-sumire.jpg" alt="本館・菫">
+    </div>
+    <div class="feature-text">
+      <p class="en-title">SUMIRE</p>
+      <h2 class="ja-title">菫<span class="reading">すみれ ― 本館</span></h2>
+      <p class="room-spec">本館／2名／28㎡</p>
+      <p class="room-price">¥20,000〜¥24,000</p>
+      <p class="lead">本館のスタンダードルーム。お二人での温泉旅行に、ちょうどいい広さです。</p>
+    </div>
+  </section>
+
+  <p class="room-note fade-in">※料金は目安です。季節により変動いたします。</p>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+      <img class="section-kamon" src="img/logo/Kagenan-wh.png" alt="">
+    </a>
+    <div class="footer-main">
+      <a href="index.html" class="home-link" aria-label="トップページへ戻る"><img class="footer-logo"
+          src="img/logo/kagen-an-vertical.png" alt="花玄庵"></a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="about.html">はじめに</a></li>
+          <li><a href="room.html">お部屋</a></li>
+          <li><a href="onsen.html">温泉</a></li>
+          <li><a href="cuisine.html">お料理</a></li>
+          <li><a href="index.html#gallery">フォトギャラリー</a></li>
+          <li><a href="index.html#access">アクセス</a></li>
+          <li><a href="news.html">お知らせ</a></li>
+        </ul>
+      </nav>
+      <a class="footer-reserve" href="reserve.html">
+        ご予約</a>
+    </div>
+    <p class="footer-contact">
+      電話：0967-00-0000<br>
+      住所：〒869-2402 熊本県阿蘇郡南小国町満願寺黒川温泉
+    </p>
+    <div class="footer-bottom">
+      <a href="#">プライバシーポリシー</a>
+      <span class="sep">|</span>
+      <a href="#">黒川温泉公式サイト</a>
+      <span class="sep">|</span>
+      <span>© KAGEN-AN</span>
+    </div>
+  </footer>
+
+  <script>
+    // 銀杏の写真スライド（4秒ごと、ゆっくりクロスフェード）
+    document.querySelectorAll('.slideshow').forEach(function (box) {
+      const imgs = box.querySelectorAll('img');
+      let i = 0;
+      setInterval(function () {
+        imgs[i].classList.remove('active');
+        i = (i + 1) % imgs.length;
+        imgs[i].classList.add('active');
+      }, 4000);
+    });
+
+    // スクロールで下からふわっとフェードイン
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-in').forEach(function (el) { io.observe(el); });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+/* 花玄庵 KAGEN-AN room
+   style.css（共通）のあとに読み込む、お部屋ページ専用の差分だけ
+   ※ページヒーローとフェードインは style.css に共通化済み */
+
+
+  
+  /* ---------- 部屋ブロック ---------- */
+  .room-block {
+    padding-top: 100px;
+    padding-bottom: 50px;
+  }
+  
+  /* 写真は3:2で高さを抑える */
+  .room-photo {
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+  }
+  
+  .room-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* スライドショー（銀杏）の中の画像は全面に */
+  .room-photo.slideshow img {
+    position: absolute;
+  }
+  
+  /* 部屋名の読み・種別 */
+  .ja-title .reading {
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    opacity: 0.85;
+    margin-left: 14px;
+  }
+  
+  /* スペック（離れ／2名／48㎡…） */
+  .room-spec {
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    opacity: 0.9;
+    margin-bottom: 10px;
+  }
+  
+  /* 料金 */
+  .room-price {
+    font-size: 19px;
+    letter-spacing: 0.12em;
+    margin-bottom: 26px;
+  }
+  
+  .room-block .lead {
+    font-size: 14.5px;
+    text-align: justify;
+  }
+  
+  /* 料金の注記 */
+  .room-note {
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.75;
+    padding: 8px 20px 0;
+  }
+  /* ---------- スマホ ---------- */
+@media (max-width: 768px) {
+  .room-lead {
+    padding-top: 44px;
+  }
+
+  .room-block {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .ja-title .reading {
+    display: block;
+    margin-left: 0;
+    margin-top: 4px;
+    font-size: 11px;
+  }
+}

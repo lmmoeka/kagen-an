@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お知らせ NEWS｜花玄庵 KAGEN-AN｜黒川温泉</title>
+  <meta name="description" content="花玄庵からのお知らせ。リニューアル客室のご案内、季節のプラン、年末年始の営業について。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Shippori+Mincho:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="news.css">
+  <script src="common.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 固定：右端の予約ボタン（スマホでは下部バー） -->
+  <a class="reserve" href="reserve.html">ご予約</a>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+      <div class="header-logo">
+        <img src="img/logo/Kagenan-wh.png" alt="花玄庵 家紋">
+        <p class="logo-en">KAGEN-AN</p>
+        <p class="logo-sub">KUROKAWA ONSEN</p>
+      </div>
+    </a>
+    <button class="menu-btn" type="button" aria-label="メニュー">
+      <span class="menu-label">MENU</span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+  </header>
+
+  <!-- ページヒーロー -->
+  <section class="page-hero">
+    <img class="page-hero-img" src="img/others/hero1.jpg" alt="花玄庵 玄関へ続く石段">
+    <div class="page-hero-title">
+      <p class="en-title">NEWS</p>
+      <h1 class="ja-title">お知らせ</h1>
+    </div>
+  </section>
+
+  <section class="section news-page fade-in">
+    <img class="section-kamon" src="img/logo/Kagenan-wh.png" alt="">
+    <article class="news-article">
+      <div class="news-meta"><time datetime="2026-11-25">2026年11月25日</time><span class="news-cat">お知らせ</span></div>
+      <h2>リニューアル客室のご予約受付を開始いたしました。</h2>
+      <p>大規模リフォームを経て生まれ変わる花玄庵。離れ・大部屋を含む全7室のご予約受付を開始いたしました。ご家族やグループでのご滞在にも、山と川の自然に抱かれる静かな時間をお楽しみください。</p>
+      <a class="more" href="room.html">お部屋を見る</a>
+    </article>
+    <article class="news-article">
+      <div class="news-meta"><time datetime="2026-11-10">2026年11月10日</time><span class="news-cat">プラン</span></div>
+      <h2>お祝い・記念日アニバーサリープランのご案内</h2>
+      <p>大切な人との記念日に。季節の会席と温泉で過ごす、お祝いの日のためのプランをご用意しております。詳しくはご予約の際にお問い合わせください。</p>
+      <a class="more" href="reserve.html">ご予約はこちら</a>
+    </article>
+    <article class="news-article">
+      <div class="news-meta"><time datetime="2026-10-28">2026年10月28日</time><span class="news-cat">季節</span></div>
+      <h2>冬の期間限定ご宿泊プランと年末年始のご案内</h2>
+      <p>湯あかりに彩られる冬の黒川温泉。期間限定のご宿泊プランと、年末年始の営業についてご案内いたします。雪の山あいで、日常を忘れる特別な時間をどうぞ。</p>
+      <a class="more" href="reserve.html">ご予約はこちら</a>
+    </article>
+  </section>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+      <img class="section-kamon" src="img/logo/Kagenan-wh.png" alt="">
+    </a>
+    <div class="footer-main">
+      <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+        <img class="footer-logo" src="img/logo/kagen-an-vertical.png" alt="花玄庵">
+      </a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="about.html">はじめに</a></li>
+          <li><a href="room.html">お部屋</a></li>
+          <li><a href="onsen.html">温泉</a></li>
+          <li><a href="cuisine.html">お料理</a></li>
+          <li><a href="index.html#gallery">フォトギャラリー</a></li>
+          <li><a href="index.html#access">アクセス</a></li>
+          <li><a href="news.html">お知らせ</a></li>
+        </ul>
+      </nav>
+      <a class="footer-reserve" href="reserve.html">
+        ご予約</a>
+    </div>
+    <p class="footer-contact">
+      電話：0967-00-0000<br>
+      住所：〒869-2402 熊本県阿蘇郡南小国町満願寺黒川温泉
+    </p>
+    <div class="footer-bottom">
+      <a href="#">プライバシーポリシー</a>
+      <span class="sep">|</span>
+      <a href="#">黒川温泉公式サイト</a>
+      <span class="sep">|</span>
+      <span>© KAGEN-AN</span>
+    </div>
+  </footer>
+
+  <script>
+    // スクロールで下からふわっとフェードイン
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-in').forEach(function (el) { io.observe(el); });
+  </script>
+</body>
+
+</html>

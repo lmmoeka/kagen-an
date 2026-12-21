@@ -1,0 +1,47 @@
+/* 花玄庵 KAGEN-AN cuisine
+   style.css（共通）のあとに読み込む、お料理ページ専用の差分だけ */
+
+.cuisine-lead {
+  padding-top: 88px;
+  padding-bottom: 24px;
+}
+
+.cuisine-block {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.cuisine-photo {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+.cuisine-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cuisine-block .lead {
+  font-size: 14.5px;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .cuisine-lead {
+    padding-top: 56px;
+  }
+
+  .cuisine-block {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+}
+
+/* お品書き入口（六盛風：大きな写真＋詳細リンク） */
+.menu-entry{align-items:left}
+.menu-entry-text{text-align:left}
+.menu-entry-title{letter-spacing:.18em;margin:18px auto 24px}
+.menu-detail{display:inline-block;margin-top:28px;padding:10px 42px;border-top:1px solid #7A2A2E;border-bottom:1px solid #7A2A2E;color:#F7ECE2;text-decoration:none;letter-spacing:.25em;transition:.3s}
+.menu-detail:hover{background:rgba(122,42,46,.25)}
+

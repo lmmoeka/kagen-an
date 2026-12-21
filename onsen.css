@@ -1,0 +1,64 @@
+/* 花玄庵 KAGEN-AN onsen
+   style.css（共通）のあとに読み込む、温泉ページ専用の差分だけ
+   ※ページヒーローとフェードインは style.css に共通化済み */
+
+/* ---------- リード ---------- */
+.onsen-lead {
+    padding-top: 88px;
+    padding-bottom: 24px;
+  }
+  
+  /* ---------- 湯ブロック ---------- */
+  .onsen-block {
+    padding-top: 100px;
+    padding-bottom: 50px;
+  }
+  
+  /* 写真は3:2で高さを抑える */
+  .onsen-photo {
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+  }
+  
+  .onsen-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* 湯ごとの短い言葉 */
+  .onsen-word {
+    font-size: 19px;
+    letter-spacing: 0.18em;
+    margin-bottom: 22px;
+  }
+  
+  .onsen-block .lead {
+    font-size: 14.5px;
+    text-align: justify;
+  }
+  
+  /* 利用時間 */
+  .onsen-time {
+    font-size: 12.5px;
+    letter-spacing: 0.12em;
+    opacity: 0.85;
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(247, 236, 226, 0.3);
+  }
+  /* ---------- スマホ ---------- */
+@media (max-width: 768px) {
+  .onsen-lead {
+    padding-top: 44px;
+  }
+
+  .onsen-block {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .onsen-word {
+    font-size: 15px;
+  }
+}

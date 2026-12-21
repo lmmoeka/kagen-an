@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約｜花玄庵 KAGEN-AN</title>
+  <meta name="description" content="花玄庵のご予約。客室ごとに空室カレンダーをご確認いただけます。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Shippori+Mincho:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="reserve.css">
+  <script src="common.js" defer></script>
+</head>
+
+<body>
+
+  <a class="reserve" href="reserve.html">ご予約</a>
+
+  <header class="site-header">
+    <div class="header-logo">
+      <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+        <img src="img/logo/Kagenan-wh.png" alt="花玄庵 家紋"></a>
+      <p class="logo-en">KAGEN-AN</p>
+      <p class="logo-sub">KUROKAWA ONSEN</p>
+    </div>
+    <button class="menu-btn" type="button" aria-label="メニュー">
+      <span class="menu-label">MENU</span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+  </header>
+
+  <section class="page-hero">
+    <img class="page-hero-img" src="img/others/hero1.jpg" alt="花玄庵 玄関へ続く石段">
+    <div class="page-hero-title">
+      <p class="en-title">RESERVE</p>
+      <h1 class="ja-title">ご予約</h1>
+    </div>
+  </section>
+
+  <section class="section reserve-lead fade-in">
+    <p class="lead">
+      客室をお選びいただき、空室カレンダーから<br>
+      ご希望の日程をお申し込みください。
+    </p>
+    <p class="reserve-note">※料金は目安です。季節により変動いたします。</p>
+  </section>
+
+  <!-- 客室選択 -->
+  <section class="section reserve-rooms fade-in">
+    <div class="reserve-room" data-room="竜胆">
+      <img src="img/room/room-rindou.jpg" alt="客室・竜胆">
+      <div class="reserve-room-text">
+        <p class="en-title">RINDOU</p>
+        <h2 class="ja-title">竜胆</h2>
+        <p class="reserve-spec">特別室・離れ／2名／48㎡／露天風呂付き</p>
+        <p class="reserve-price">55,000円〜60,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+
+    <div class="reserve-room" data-room="銀杏">
+      <img src="img/room/room-icho.jpg" alt="客室・銀杏">
+      <div class="reserve-room-text">
+        <p class="en-title">ICHO</p>
+        <h2 class="ja-title">銀杏</h2>
+        <p class="reserve-spec">大部屋／4〜8名／88㎡</p>
+        <p class="reserve-price">25,000円〜32,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+
+    <div class="reserve-room" data-room="楓">
+      <img src="img/room/room-kaede.jpg" alt="客室・楓">
+      <div class="reserve-room-text">
+        <p class="en-title">KAEDE</p>
+        <h2 class="ja-title">楓</h2>
+        <p class="reserve-spec">離れ／2〜5名／68㎡／半露天風呂付き</p>
+        <p class="reserve-price">38,000円〜45,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+
+    <div class="reserve-room" data-room="桜">
+      <img src="img/room/room-sakura.jpg" alt="客室・桜">
+      <div class="reserve-room-text">
+        <p class="en-title">SAKURA</p>
+        <h2 class="ja-title">桜</h2>
+        <p class="reserve-spec">本館／3〜5名／55㎡</p>
+        <p class="reserve-price">26,000円〜32,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+
+    <div class="reserve-room" data-room="藤">
+      <img src="img/room/room-fuji.jpg" alt="客室・藤">
+      <div class="reserve-room-text">
+        <p class="en-title">FUJI</p>
+        <h2 class="ja-title">藤</h2>
+        <p class="reserve-spec">本館／3〜4名／46㎡</p>
+        <p class="reserve-price">24,000円〜30,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+
+    <div class="reserve-room" data-room="桔梗">
+      <img src="img/room/room-kikyo.jpg" alt="客室・桔梗">
+      <div class="reserve-room-text">
+        <p class="en-title">KIKYO</p>
+        <h2 class="ja-title">桔梗</h2>
+        <p class="reserve-spec">本館／2〜3名／36㎡</p>
+        <p class="reserve-price">22,000円〜28,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+
+    <div class="reserve-room" data-room="菫">
+      <img src="img/room/room-sumire.jpg" alt="客室・菫">
+      <div class="reserve-room-text">
+        <p class="en-title">SUMIRE</p>
+        <h2 class="ja-title">菫</h2>
+        <p class="reserve-spec">本館／2名／28㎡</p>
+        <p class="reserve-price">20,000円〜24,000円</p>
+        <button class="reserve-btn" type="button">この客室を選ぶ</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 空室カレンダー＋申込 -->
+  <section class="section reserve-form-section fade-in" id="reserveForm">
+    <p class="en-title">CALENDAR</p>
+    <h2 class="ja-title">空室カレンダー</h2>
+    <p class="reserve-selected">選択中の客室：<span id="selectedRoom">未選択</span></p>
+
+    <div class="calendar">
+      <div class="calendar-head">
+        <button type="button" id="prevMonth">‹</button>
+        <p id="calendarTitle"></p>
+        <button type="button" id="nextMonth">›</button>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+      <p class="calendar-legend">○ 空室あり　△ 残りわずか　× 満室</p>
+    </div>
+
+    <form class="reserve-form" id="bookingForm">
+      <label>チェックイン日
+        <input type="date" name="checkin" required>
+      </label>
+      <label>泊数
+        <select name="nights">
+          <option>1泊</option>
+          <option>2泊</option>
+          <option>3泊</option>
+        </select>
+      </label>
+      <label>人数
+        <select name="guests">
+          <option>1名</option>
+          <option selected>2名</option>
+          <option>3名</option>
+          <option>4名</option>
+          <option>5名以上</option>
+        </select>
+      </label>
+      <label>お名前
+        <input type="text" name="name" required>
+      </label>
+      <label>電話番号
+        <input type="tel" name="tel" required>
+      </label>
+      <label>メールアドレス
+        <input type="email" name="email" required>
+      </label>
+      <label>ご要望
+        <textarea name="request" rows="4" placeholder="お祝い・記念日のご相談など"></textarea>
+      </label>
+      <button class="reserve-submit" type="submit">予約を申し込む</button>
+    </form>
+    <p class="reserve-note">お電話でのご予約：0967-00-0000</p>
+  </section>
+
+  <footer class="site-footer fade-in">
+    <a href="index.html" class="home-link" aria-label="トップページへ戻る">
+      <img class="section-kamon" src="img/logo/Kagenan-wh.png" alt="">
+    </a>
+    <div class="footer-main">
+      <a href="index.html" class="home-link" aria-label="トップページへ戻る"><img class="footer-logo"
+          src="img/logo/kagen-an-vertical.png" alt="花玄庵"></a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="index.html#about">はじめに</a></li>
+          <li><a href="room.html">お部屋</a></li>
+          <li><a href="onsen.html">温泉</a></li>
+          <li><a href="cuisine.html">お料理</a></li>
+          <li><a href="index.html#gallery">フォトギャラリー</a></li>
+          <li><a href="index.html#access">アクセス</a></li>
+          <li><a href="news.html">お知らせ</a></li>
+        </ul>
+      </nav>
+      <a class="footer-reserve" href="reserve.html">ご予約</a>
+    </div>
+    <p class="footer-contact">
+      電話：0967-00-0000<br>
+      住所：〒869-2402 熊本県阿蘇郡南小国町満願寺黒川温泉
+    </p>
+    <div class="footer-bottom">
+      <a href="#">プライバシーポリシー</a>
+      <span class="sep">|</span>
+      <a href="#">黒川温泉公式サイト</a>
+      <span class="sep">|</span>
+      <span>© KAGEN-AN</span>
+    </div>
+  </footer>
+
+  <script>
+    // 客室選択
+    const selectedRoom = document.getElementById('selectedRoom');
+    document.querySelectorAll('.reserve-room').forEach(function (room) {
+      room.querySelector('.reserve-btn').addEventListener('click', function () {
+        document.querySelectorAll('.reserve-room').forEach(function (r) {
+          r.classList.remove('selected');
+        });
+        room.classList.add('selected');
+        selectedRoom.textContent = room.dataset.room;
+        document.getElementById('reserveForm').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // 空室カレンダー（見本表示）
+    let current = new Date();
+    current.setDate(1);
+
+    function renderCalendar() {
+      const y = current.getFullYear();
+      const m = current.getMonth();
+      document.getElementById('calendarTitle').textContent = y + '年' + (m + 1) + '月';
+      const grid = document.getElementById('calendarGrid');
+      grid.innerHTML = '';
+      ['日', '月', '火', '水', '木', '金', '土'].forEach(function (d) {
+        const cell = document.createElement('div');
+        cell.className = 'cal-dow';
+        cell.textContent = d;
+        grid.appendChild(cell);
+      });
+      const firstDow = new Date(y, m, 1).getDay();
+      const lastDate = new Date(y, m + 1, 0).getDate();
+      for (let i = 0; i < firstDow; i++) {
+        grid.appendChild(document.createElement('div'));
+      }
+      const marks = ['○', '○', '○', '△', '○', '×', '○'];
+      for (let d = 1; d <= lastDate; d++) {
+        const cell = document.createElement('div');
+        cell.className = 'cal-day';
+        cell.innerHTML = d + '<span>' + marks[(d + m) % marks.length] + '</span>';
+        grid.appendChild(cell);
+      }
+    }
+
+    document.getElementById('prevMonth').addEventListener('click', function () {
+      current.setMonth(current.getMonth() - 1);
+      renderCalendar();
+    });
+    document.getElementById('nextMonth').addEventListener('click', function () {
+      current.setMonth(current.getMonth() + 1);
+      renderCalendar();
+    });
+    renderCalendar();
+
+    // 申込（見本）
+    document.getElementById('bookingForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('ご予約のお申し込みを受け付けました。\n確認メールをお送りいたします。');
+    });
+  </script>
+</body>
+
+</html>
